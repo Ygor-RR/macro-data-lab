@@ -2,13 +2,13 @@
 
 Pipeline de coleta e análise de dados macroeconômicos do Brasil, construído como portfólio de research macro com Python.
 
-O objetivo é automatizar a coleta de indicadores econômicos diretamente de APIs públicas, transformar as séries temporais e gerar análises prontas para uso — sem depender de Excel manual.
+O objetivo é automatizar a coleta de indicadores econômicos diretamente de APIs públicas, transformar as séries temporais e gerar análises prontas para uso, sem depender de Excel manual.
 
 ---
 
 ## Motivação
 
-Este projeto nasceu da necessidade de construir um stack de research macro parecido com o que analistas usam no dia a dia. A ideia é evoluir de forma incremental: começando com coleta e transformação de dados, passando por visualizações e chegando a modelos econométricos.
+Este projeto nasceu da vontade de desenvolver habilidades de research macro parecido com o que analistas usam no dia a dia. A ideia é evoluir de forma incremental: começando com coleta e transformação de dados, passando por visualizações e chegando a modelos econométricos.
 
 ---
 
@@ -60,7 +60,7 @@ Este projeto nasceu da necessidade de construir um stack de research macro parec
 ---
 
 ## Estrutura do projeto
-
+```
 macro-data-lab/
 ├── data/
 │ ├── raw/ # dados brutos baixados da API
@@ -76,7 +76,7 @@ macro-data-lab/
 ├── tests/
 ├── main.py # ponto de entrada do pipeline
 └── requirements.txt
-
+```
 
 ---
 
