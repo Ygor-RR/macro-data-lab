@@ -1,0 +1,8 @@
+pandas
+numpy
+requests
+python-bcb
+sidrapy
+matplotlib
+plotly
+python-dotenv
